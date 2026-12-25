@@ -1,0 +1,13 @@
+{
+  "name": "Bitpont",
+  "lead_category": "DeFi",
+  "tags": ["DeFi", "Token Swaps", "Bridges", "Yield"],
+  "ecosystem": ["Ethereum", "Base", "Solana", "Arbitrum"],
+  "description": "Bitpont lets users compare token swaps and cross-chain transfers before approving a transaction in their wallet. Its Earn explorer separates base yield from incentives and shows pool size across networks.",
+  "primary_url": "https://www.bitpont.com/",
+  "product_url": "https://www.bitpont.com/earn/",
+  "founded": "n/a",
+  "hq": "Romania",
+  "token": "n/a",
+  "twitter": "https://x.com/bitpont"
+}
